@@ -1,0 +1,187 @@
+/* --------------------
+✨ ESTILOS GENERALES
+--------------------- */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top, #0f172a 0%, #1e293b 80%);
+  color: #e2e8f0;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Fondo con efecto blur */
+body::before {
+  content: "";
+  position: fixed;
+  top: -100px;
+  left: -100px;
+  width: 200%;
+  height: 200%;
+  background: url("https://www.transparenttextures.com/patterns/stardust.png"),
+    linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(236, 72, 153, 0.2));
+  backdrop-filter: blur(50px);
+  z-index: -1;
+}
+
+/* --------------------
+🔷 ENCABEZADO
+--------------------- */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(30, 41, 59, 0.8);
+  padding: 1rem 2rem;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+header h1 {
+  color: #93c5fd;
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  color: #60a5fa;
+}
+
+.logo span {
+  color: #f472b6;
+}
+
+/* --------------------
+🔐 LOGIN / REGISTER
+--------------------- */
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(100vh - 60px);
+}
+
+.card {
+  background: rgba(30, 41, 59, 0.9);
+  border-radius: 20px;
+  padding: 3rem 2.5rem;
+  width: 400px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+h2 {
+  margin-bottom: 1.5rem;
+  color: #60a5fa;
+  font-weight: 600;
+}
+
+/* Inputs */
+label {
+  display: block;
+  text-align: left;
+  font-size: 14px;
+  color: #9ca3af;
+  margin-top: 10px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  margin-top: 5px;
+  border-radius: 10px;
+  background: #334155;
+  color: #f1f5f9;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+  outline: 2px solid #60a5fa;
+}
+
+/* Botones */
+button {
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+button:hover {
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+  transform: scale(1.05);
+}
+
+/* Botón rojo */
+.logout {
+  background: linear-gradient(90deg, #ef4444, #dc2626);
+}
+.logout:hover {
+  background: linear-gradient(90deg, #f87171, #ef4444);
+}
+
+/* --------------------
+📋 DASHBOARD
+--------------------- */
+.dashboard {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: 3rem auto;
+  animation: fadeIn 1s ease;
+}
+
+/* Formulario de tareas */
+.task-form {
+  background: rgba(30, 41, 59, 0.85);
+  border-radius: 15px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.task-form textarea {
+  grid-column: span 2;
+}
+
+/* Tarjetas de tareas */
+.task-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.task-card {
+  background: rgba(51, 65, 85, 0.9);
+  border-left: 5px solid #3b82f6;
+  padding: 1rem;
+  border-radius: 12px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+.task-card:hover {
+  transform: translateY(-5px);
+  background: rgba(59, 73, 100, 0.95);
+}
+
+.task-card h3 {
+  color: #93c5fd;
+  margin-bottom: 0.5rem;
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}

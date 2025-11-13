@@ -1,0 +1,112 @@
+.task-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 20px;
+  color: #f1f5f9;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.task-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
+}
+
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-header h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.priority {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.priority.alta {
+  background: rgba(255, 90, 90, 0.2);
+  color: #ff6b6b;
+}
+.priority.media {
+  background: rgba(255, 184, 77, 0.2);
+  color: #ffb84d;
+}
+.priority.baja {
+  background: rgba(72, 187, 120, 0.2);
+  color: #48bb78;
+}
+
+.description {
+  margin: 10px 0;
+  font-size: 0.95rem;
+  color: #cbd5e1;
+}
+
+.tags {
+  margin-bottom: 10px;
+}
+
+.tag {
+  background: rgba(59, 130, 246, 0.2);
+  color: #93c5fd;
+  border-radius: 8px;
+  padding: 3px 8px;
+  font-size: 0.8rem;
+  margin-right: 6px;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #94a3b8;
+  margin-top: 8px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.btn {
+  flex: 1;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 10px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.btn.complete {
+  background: #22c55e;
+  color: white;
+}
+.btn.edit {
+  background: #3b82f6;
+  color: white;
+}
+.btn.delete {
+  background: #ef4444;
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* Estado completada */
+.completed {
+  opacity: 0.7;
+  background: rgba(0, 255, 0, 0.08);
+}

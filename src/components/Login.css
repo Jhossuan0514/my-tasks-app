@@ -1,0 +1,181 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at 20% 30%, #0f172a, #020617 70%);
+  color: #f1f5f9;
+  overflow: hidden;
+  transition: background 0.6s ease, color 0.6s ease;
+}
+
+/* ✨ Fondo animado con gradientes */
+body::before {
+  content: "";
+  position: absolute;
+  width: 150%;
+  height: 150%;
+  background: conic-gradient(from 180deg, #8b5cf6, #06b6d4, #14b8a6, #8b5cf6);
+  animation: spin 12s linear infinite;
+  opacity: 0.15;
+  filter: blur(80px);
+  z-index: 0;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 🌟 Contenedor principal */
+.login-container {
+  position: relative;
+  z-index: 2;
+  width: 400px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 24px;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.3);
+  padding: 50px 40px;
+  text-align: center;
+  animation: fadeUp 1s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 🧠 Título */
+.app-title {
+  font-size: 2.3rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #8b5cf6, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 1rem;
+  opacity: 0.75;
+  margin-bottom: 35px;
+}
+
+/* 📋 Formulario */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.login-form input {
+  background: rgba(255, 255, 255, 0.12);
+  border: 2px solid transparent;
+  padding: 14px;
+  border-radius: 12px;
+  color: #f8fafc;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.login-form input:focus {
+  border-color: #8b5cf6;
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 0 12px rgba(139, 92, 246, 0.6);
+}
+
+.login-form input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* 🔘 Botón */
+.btn-login {
+  background: linear-gradient(90deg, #8b5cf6, #06b6d4);
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(6, 182, 212, 0.3);
+}
+
+.btn-login:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(139, 92, 246, 0.7);
+}
+
+/* 💬 Nota inferior */
+.note {
+  margin-top: 30px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* ☀️🌙 Botón modo oscuro/claro */
+.theme-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  color: white;
+  font-size: 1.3rem;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: rotate(10deg) scale(1.1);
+}
+
+/* 🌤️ Modo claro */
+body.light {
+  background: linear-gradient(135deg, #e2e8f0, #f8fafc);
+  color: #1e293b;
+}
+
+body.light::before {
+  background: conic-gradient(from 180deg, #06b6d4, #8b5cf6, #3b82f6, #06b6d4);
+  opacity: 0.2;
+}
+
+body.light .login-container {
+  background: rgba(255, 255, 255, 0.7);
+  color: #1e293b;
+}
+
+body.light .login-form input {
+  background: rgba(255, 255, 255, 0.85);
+  color: #1e293b;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+body.light .btn-login {
+  background: linear-gradient(90deg, #06b6d4, #8b5cf6);
+  box-shadow: 0 0 20px rgba(6, 182, 212, 0.5);
+}
