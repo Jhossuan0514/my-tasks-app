@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/my-tasks-app/static/css/main.ff79941a.css",
+    "main.js": "/my-tasks-app/static/js/main.60021e3b.js",
+    "index.html": "/my-tasks-app/index.html",
+    "main.ff79941a.css.map": "/my-tasks-app/static/css/main.ff79941a.css.map",
+    "main.60021e3b.js.map": "/my-tasks-app/static/js/main.60021e3b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ff79941a.css",
+    "static/js/main.60021e3b.js"
+  ]
+}
